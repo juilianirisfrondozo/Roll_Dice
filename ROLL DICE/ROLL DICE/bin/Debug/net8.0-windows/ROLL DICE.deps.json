@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ROLL DICE/1.0.0": {
+        "runtime": {
+          "ROLL DICE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ROLL DICE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

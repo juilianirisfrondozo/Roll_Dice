@@ -1,0 +1,17 @@
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\bin\Debug\net8.0-windows\ROLL DICE.exe
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\bin\Debug\net8.0-windows\ROLL DICE.deps.json
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\bin\Debug\net8.0-windows\ROLL DICE.runtimeconfig.json
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\bin\Debug\net8.0-windows\ROLL DICE.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\bin\Debug\net8.0-windows\ROLL DICE.pdb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL_DICE.Form1.resources
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL_DICE.Resources.resources
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.vbproj.GenerateResource.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.AssemblyInfoInputs.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.AssemblyInfo.vb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.vbproj.CoreCompileInputs.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\refint\ROLL DICE.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.pdb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ROLL DICE.genruntimeconfig.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\ROLL DICE\ROLL DICE\obj\Debug\net8.0-windows\ref\ROLL DICE.dll
